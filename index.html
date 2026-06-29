@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Student Identity Cipher</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <div class="container">
+        <div id="heading-container">
+            <h1>STUDENT IDENTITY CIPHER</h1>
+        </div>
+        <div id="main-container">
+            <div class="box">
+                <div class="heading">
+                    <h2>Controls</h2>
+                </div>
+                <form id="controls">
+                    <div class="row">
+                        <div>
+                            <input type="radio" name="code" id="encrypt" value="encrypt" checked="checked" />
+                            <label for="encrypt">Encrypt</label>
+                        </div>
+                        <div>
+                            <input type="radio" name="code" id="decrypt" value="decrypt" />
+                            <label for="decrypt">Decrypt</label>
+                        </div>
+                    </div>
+                    <div class="column">
+                        <div>
+                            <span>Full Name</span>
+                            <input type="text" id="full-name" placeholder="Juan Dela Cruz" value="" />
+                        </div>
+                        <div>
+                            <span>Year Level</span>
+                            <input type="number" id="year-level" min="1" max="4" placeholder="0" value="" />
+                        </div>
+                        <div>
+                            <span>Course</span>
+                            <input type="text" id="course" placeholder="BSIT" value="" />
+                        </div>
+                        <div>
+                            <span>Key N</span>
+                            <input type="number" id="key-n" min="1" max="25" placeholder="0" value="" />
+                        </div>
+                    </div>
+                    <input type="submit" name="submit" id="submit" value="Submit" />
+                </form>
+            </div>
+            <div class="box">
+                <div class="heading">
+                    <h2 id="heading-input">Plaintext</h2>
+                </div>
+                <textarea placeholder="Plaintext will appear here" rows="20" id="input-text" readonly></textarea>
+                <p id="status"></p>
+            </div>
+            <div class="box">
+                <div class="heading">
+                    <h2 id="heading-output">Ciphertext</h2>
+                </div>
+                <textarea readonly placeholder="Output" rows="20" id="output-text"></textarea>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
